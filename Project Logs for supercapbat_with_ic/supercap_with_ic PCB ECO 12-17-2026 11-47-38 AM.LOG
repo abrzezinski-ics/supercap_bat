@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=GND Pin=U1-13
+Change Net Name : Old Net Name=NetC5_1 New Net Name=SUP
+Change Net Name : Old Net Name=NetL1_2 New Net Name=SW
+Change Net Name : Old Net Name=NetR1_1 New Net Name=OSEL
+Change Net Name : Old Net Name=NetR2_1 New Net Name=VCHG
+Change Net Name : Old Net Name=NetR3_1 New Net Name=ICHG
